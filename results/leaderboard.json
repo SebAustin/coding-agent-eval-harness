@@ -1,7 +1,7 @@
 {
   "version": "0.2.0",
   "seed": "seed_50",
-  "created_at": "2026-12-11T02:29:09.123295+00:00",
+  "created_at": "2026-12-12T02:21:11.457659+00:00",
   "entries": [
     {
       "agent_id": "aider",
@@ -18,7 +18,7 @@
       "contamination_rate": 0.0,
       "n_errors": 20,
       "total_cost_usd": 0.0,
-      "mean_latency_ms": 2163.1129087999793
+      "mean_latency_ms": 1152.3181903999955
     },
     {
       "agent_id": "claude-code",
@@ -35,7 +35,7 @@
       "contamination_rate": 0.0,
       "n_errors": 20,
       "total_cost_usd": 0.0,
-      "mean_latency_ms": 13388.592455149997
+      "mean_latency_ms": 15843.881225549998
     }
   ]
 }
